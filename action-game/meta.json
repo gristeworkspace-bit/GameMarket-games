@@ -1,0 +1,7 @@
+{
+  "title": "Action Game",
+  "description": "十字キーと丸ボタンで遊ぶ、マリオ風のアクションゲームです。",
+  "icon": "icon.svg",
+  "pageUrl": "index.html",
+  "tags": ["アクション", "プラットフォーム", "PWA"]
+}

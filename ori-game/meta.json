@@ -1,0 +1,7 @@
+{
+  "title": "OriGame",
+  "description": "Unity WebGL で公開された OriProject のゲームです。",
+  "icon": "icon.svg",
+  "pageUrl": "index.html",
+  "tags": ["Unity", "WebGL", "Adventure"]
+}

@@ -1,0 +1,8 @@
+{
+  "title": "Game Template",
+  "description": "ゲーム制作者向けの PWA テンプレートです。公開前の基本ファイルとダウンロードルールを含みます。",
+  "notes": "Updated 2026-05-31: manifest compatibility tweaks",
+  "icon": "icon.svg",
+  "pageUrl": "index.html",
+  "tags": ["テンプレート", "PWA", "制作向け"]
+}
